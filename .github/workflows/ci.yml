@@ -20,9 +20,9 @@ jobs:
         with:
           python-version: '3.x'
 
-      # Step 3: Run the application
+      # file does not exist misspelled
       - name: Run application
-        run: python app.py
+        run: python app2.py
 
       # Step 4: Optional: Echo success message
       - name: Build Success
